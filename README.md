@@ -27,4 +27,4 @@ En este perfil encontrarás proyectos académicos y personales que representan m
 
 ### 📫 Contacto
 
-- GitHub: [@AngeloEstrada](https://github.com/AngeloEstrada)
+- GitHub: [@angelodejesus2007](https://github.com/angelodejesus2007)
