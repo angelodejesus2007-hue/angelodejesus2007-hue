@@ -27,4 +27,4 @@ En este perfil encontrarás proyectos académicos y personales que representan m
 
 ### 📫 Contacto
 
-- GitHub: [@angelodejesus2007](https://github.com/angelodejesus2007)
+- GitHub: [@angelodejesus2007-hue](https://github.com/angelodejesus2007-hue)
